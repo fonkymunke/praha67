@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prag Countdown</title>
+<meta name="claude:search" content="Ein glitzernder, kawaii Gyaru-Countdown bis zur Prag-Fahrt am 27.12. um 8:00 Uhr. Mit einem Glitzerhasen, der einen Fisch angelt, einem Ich-freue-mich-Knopf mit Zähler und vielen Spielzeug-Eingaben: Gyaru-Name, Glitzer-Regler, Outfit-Wahl, Koffer-Checkliste, Aura-Farbe, Semi-Genius-Slider und Casino-Budget. Pink, Leopard, Gold, Sticker-Look wie ein Purikura-Automat.">
+<link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe0f1,#2a0b2e);--ink:light-dark(#4a0a3c,#ffe6f6);--pink:#ff3fa4;--lila:#b16cff;--gold:#ffc83d;--card:light-dark(#fff8fd,#3d1243);--aura:#ff3fa4}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(circle at 15% 10%,#ff9fd480,transparent 40%),radial-gradient(circle at 85% 30%,#c9a0ff70,transparent 45%),radial-gradient(circle at 50% 90%,#ffc83d40,transparent 40%);color:var(--ink);font:17px/1.55 "Zen Maru Gothic",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2{font-family:"Mochiy Pop One","Zen Maru Gothic",sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px 60px;position:relative;z-index:1}
+.card{background:var(--card);border:4px solid var(--aura);border-radius:32px;padding:24px;box-shadow:0 8px 0 var(--lila),0 0 34px color-mix(in srgb,var(--aura) 40%,transparent);margin-top:28px;position:relative}
+.card::before{content:"♡";position:absolute;top:-22px;right:22px;font:30px "Mochiy Pop One";color:var(--aura);background:var(--card);border:4px solid var(--aura);border-radius:50%;width:52px;height:52px;display:grid;place-items:center;transform:rotate(12deg)}
+.leo{background-color:#f6c26b;background-image:radial-gradient(ellipse 9px 7px at 20% 30%,#3a1d0a 55%,transparent 60%),radial-gradient(ellipse 7px 9px at 70% 60%,#3a1d0a 55%,transparent 60%),radial-gradient(ellipse 8px 6px at 45% 85%,#3a1d0a 55%,transparent 60%),radial-gradient(ellipse 6px 8px at 85% 15%,#3a1d0a 55%,transparent 60%);background-size:46px 46px}
+.glit{background:linear-gradient(90deg,#ff3fa4,#ffc83d,#b16cff,#3fd8ff,#ff3fa4);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
+#sparkles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.sp{position:absolute;animation:tw 2.4s ease-in-out infinite;text-shadow:0 0 8px #fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="sparkles"></div>
+
+<style>
+.marq{overflow:hidden;white-space:nowrap;padding:10px 0;font:18px "Mochiy Pop One";color:#3a1d0a;border-bottom:4px solid var(--aura);position:relative;z-index:2}
+.marq span{display:inline-block;animation:mq 18s linear infinite;padding-left:100%}
+@keyframes mq{to{transform:translateX(-100%)}}
+</style>
+<div class="marq leo"><span>✧ GYARU POWER ✧ PRAG ODER NIX ✧ ギャル最強 ✧ MEHR GLITZER ✧ KAWAII BIS ZUM TOD (DER LANGEWEILE) ✧ PLATEAUSCHUHE PFLICHT ✧ チョベリグ ✧ BUS GO BRRR ✧</span></div>
+
+<div class="wrap">
+<style>
+.hero{text-align:center;padding-top:24px}
+.hero h1{font-size:clamp(36px,7.5vw,70px);filter:drop-shadow(3px 3px 0 #fff) drop-shadow(-2px -2px 0 #fff)}
+.jp{font:clamp(16px,3vw,22px) "Mochiy Pop One";color:var(--aura);letter-spacing:.1em}
+.tag{display:inline-block;background:var(--aura);color:#fff;border-radius:99px;padding:6px 18px;font-weight:900;transform:rotate(-3deg);margin:6px 0;box-shadow:3px 3px 0 var(--gold)}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.cd div{background:linear-gradient(160deg,#ff6ec4,#b16cff);color:#fff;border-radius:26px;padding:16px 6px;box-shadow:inset 0 -6px 0 #0002,0 0 0 4px #fff,0 0 0 8px var(--gold);animation:bob 2.6s ease-in-out infinite;position:relative}
+.cd div::after{content:"♡";position:absolute;top:4px;right:10px;font-size:16px}
+.cd div:nth-child(2){animation-delay:.3s}.cd div:nth-child(3){animation-delay:.6s}.cd div:nth-child(4){animation-delay:.9s}
+.cd b{display:block;font:clamp(32px,8vw,68px)/1 "Mochiy Pop One",sans-serif;text-shadow:3px 3px 0 #ff3fa4}
+.cd span{font-weight:900;font-size:14px}
+.sub{margin-top:16px;font-weight:900;font-size:18px}
+</style>
+<header class="hero">
+  <div class="jp">プラハ行き ☆ カウントダウン</div>
+  <div class="tag">✿ PRAG-FAHRT ✿ 27.12. ✿ 8:00 UHR ✿</div>
+  <h1 class="glit">Prag, wir kommen~!! ☆彡</h1>
+  <div class="cd" id="cd">
+    <div><b id="d">–</b><span>Tage</span></div>
+    <div><b id="h">–</b><span>Stunden</span></div>
+    <div><b id="m">–</b><span>Minuten</span></div>
+    <div><b id="s">–</b><span>Sekunden</span></div>
+  </div>
+  <p class="sub" id="nonsense">Lade Unsinn …</p>
+</header>
+
+<style>
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;align-items:stretch}
+.duo .card{text-align:center}
+.duo h2{font-size:24px;margin-bottom:6px}
+.duo svg{width:100%;height:auto;max-height:260px}
+.ha{font:16px "Mochiy Pop One";fill:var(--pink);animation:tw 1.4s infinite}
+#fish{animation:fish 2.2s ease-in-out infinite;transform-origin:250px 170px}
+@keyframes fish{0%,100%{transform:translateY(20px) rotate(10deg)}50%{transform:translateY(-14px) rotate(-14deg)}}
+#rod{animation:rod 2.2s ease-in-out infinite;transform-origin:95px 170px}
+@keyframes rod{50%{transform:rotate(-6deg)}}
+#joyBtn{font:clamp(22px,5vw,34px) "Mochiy Pop One",sans-serif;color:#fff;background:linear-gradient(135deg,#ff3fa4,#ff9bd2,#b16cff);border:5px solid #fff;border-radius:99px;padding:18px 30px;cursor:pointer;box-shadow:0 0 0 5px var(--gold),0 10px 0 #a0207a;margin-top:20px}
+#joyBtn:active{transform:translateY(6px) scale(.97);box-shadow:0 0 0 5px var(--gold),0 4px 0 #a0207a}
+#joyBtn:focus-visible{outline:4px dashed var(--lila);outline-offset:8px}
+#joyN{display:block;font:clamp(56px,13vw,110px)/1 "Mochiy Pop One";margin-top:18px}
+.pop-float{position:fixed;pointer-events:none;font:22px "Mochiy Pop One";color:var(--pink);animation:up 1s ease-out forwards;z-index:5}
+@keyframes up{to{transform:translateY(-90px) scale(1.4);opacity:0}}
+</style>
+<section class="duo">
+  <div class="card">
+    <h2 class="glit">Glitzerhase Bunbun angelt ✧</h2>
+    <svg viewBox="0 0 320 220" aria-label="Ein Hase mit Herz-Sonnenbrille angelt einen Fisch">
+      <rect x="0" y="170" width="320" height="50" rx="20" fill="#6fd6ff"/>
+      <path d="M0 175 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#fff" stroke-width="4" fill="none"/>
+      <g id="rod">
+        <line x1="95" y1="140" x2="235" y2="30" stroke="#b16cff" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="235" cy="30" r="6" fill="#ffc83d"/>
+        <path d="M235 30 Q250 90 250 140" stroke="#4a0a3c" stroke-width="2" fill="none"/>
+      </g>
+      <g id="fish">
+        <ellipse cx="250" cy="165" rx="34" ry="20" fill="#ffc83d" stroke="#4a0a3c" stroke-width="4"/>
+        <path d="M282 165 L306 148 L306 182 Z" fill="#ff7cc8" stroke="#4a0a3c" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="236" cy="160" r="6" fill="#fff" stroke="#4a0a3c" stroke-width="3"/><circle cx="235" cy="160" r="2.5" fill="#4a0a3c"/>
+        <path d="M222 170 q6 5 12 0" stroke="#4a0a3c" stroke-width="3" fill="none"/>
+        <text x="200" y="135" class="ha">nyoo?!</text>
+      </g>
+      <g>
+        <ellipse cx="60" cy="150" rx="40" ry="34" fill="#fff" stroke="#4a0a3c" stroke-width="5"/>
+        <ellipse cx="45" cy="60" rx="11" ry="34" fill="#fff" stroke="#4a0a3c" stroke-width="5" transform="rotate(-12 45 60)"/>
+        <ellipse cx="78" cy="58" rx="11" ry="34" fill="#fff" stroke="#4a0a3c" stroke-width="5" transform="rotate(14 78 58)"/>
+        <ellipse cx="45" cy="62" rx="4" ry="22" fill="#ffb3dc" transform="rotate(-12 45 62)"/>
+        <ellipse cx="78" cy="60" rx="4" ry="22" fill="#ffb3dc" transform="rotate(14 78 60)"/>
+        <circle cx="62" cy="108" r="32" fill="#fff" stroke="#4a0a3c" stroke-width="5"/>
+        <path d="M48 112 c-14 -8 -10 -22 0 -14 c10 -8 14 6 0 14z" fill="#ff3fa4" stroke="#4a0a3c" stroke-width="3"/>
+        <path d="M76 112 c-14 -8 -10 -22 0 -14 c10 -8 14 6 0 14z" fill="#ff3fa4" stroke="#4a0a3c" stroke-width="3"/>
+        <line x1="54" y1="103" x2="70" y2="103" stroke="#4a0a3c" stroke-width="3"/>
+        <path d="M54 124 q8 8 16 0" stroke="#4a0a3c" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <ellipse cx="38" cy="120" rx="6" ry="4" fill="#ff8fc8"/><ellipse cx="86" cy="120" rx="6" ry="4" fill="#ff8fc8"/>
+        <path d="M50 78 l6 -10 l6 10 l6 -10 l6 10 z" fill="#ffc83d" stroke="#4a0a3c" stroke-width="2"/>
+        <path d="M30 175 h18 v12 h-22z M72 175 h18 v12 h-22z" fill="#ff3fa4" stroke="#4a0a3c" stroke-width="3"/>
+      </g>
+    </svg>
+    <p>Bunbun angelt den Fisch „Herr Karpfen von Moldau“. Der Fisch hat dafür keine Zeit, er muss auch nach Prag.</p>
+  </div>
+
+  <div class="card">
+    <h2 class="glit">Freuometer ♡</h2>
+    <button id="joyBtn" type="button">ICH FREUE MICH ♡</button>
+    <b id="joyN" class="glit">0</b>
+    <p id="joyMsg">× gefreut</p>
+  </div>
+</section>
+
+<style>
+.toys{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:8px}
+.toys h2{font-size:22px;margin-bottom:12px}
+.toys input[type=text],.toys input[type=number]{width:100%;font:18px "Zen Maru Gothic",sans-serif;padding:12px 16px;border-radius:20px;border:4px solid var(--lila);background:light-dark(#fff,#2a0b2e);color:var(--ink)}
+.toys input:focus-visible{outline:4px solid var(--gold)}
+input[type=range]{width:100%;height:44px;accent-color:var(--aura)}
+.big{font:clamp(26px,5vw,40px)/1.15 "Mochiy Pop One";color:var(--aura);margin:12px 0 4px;overflow-wrap:anywhere}
+.say{font-weight:900}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0}
+.chips span{display:inline-block;padding:10px 16px;border-radius:99px;border:3px solid var(--aura);font-weight:900;min-height:44px}
+.chips input:checked+span{background:var(--aura);color:#fff;box-shadow:0 0 0 3px var(--gold)}
+.chips input:focus-visible+span{outline:3px dashed var(--lila);outline-offset:3px}
+.check label{display:flex;align-items:center;gap:10px;font-weight:900;padding:6px 0;cursor:pointer}
+.check input{width:24px;height:24px;accent-color:var(--aura)}
+.bar{height:22px;border-radius:99px;background:light-dark(#ffd0ea,#5a1d61);overflow:hidden;border:3px solid var(--aura);margin-top:10px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff3fa4,#ffc83d,#b16cff);transition:width .3s}
+.colors{display:flex;flex-wrap:wrap;gap:10px}
+.colors button{width:48px;height:48px;border-radius:50%;border:4px solid #fff;cursor:pointer;box-shadow:0 0 0 3px #4a0a3c33}
+.colors button[aria-pressed=true]{box-shadow:0 0 0 4px var(--gold);transform:scale(1.12)}
+.eur{display:flex;align-items:center;gap:10px;font:24px "Mochiy Pop One"}
+.wide{grid-column:1/-1}
+</style>
+<section class="toys">
+  <div class="card">
+    <h2 class="glit">Dein Gyaru-Name ✧</h2>
+    <input type="text" id="gname" placeholder="Dein normaler, langweiliger Name">
+    <div class="big" id="gout">✧Prinzessin-chan✧</div>
+    <p class="small say">So stellst du dich in Prag vor. Ausnahmslos.</p>
+  </div>
+
+  <div class="card">
+    <h2 class="glit">Glitzer-Regler ✦</h2>
+    <input type="range" id="glitter" min="0" max="150" value="40">
+    <div class="big" id="glitN">40 Glitzer</div>
+    <p class="say" id="glitTxt"></p>
+  </div>
+
+  <div class="card">
+    <h2 class="glit">Outfit für Tag 1</h2>
+    <div class="chips" id="outfit">
+      <label><input type="radio" name="outfit" id="o1" value="leo"><span>Leopard 🐆</span></label>
+      <label><input type="radio" name="outfit" id="o2" value="fluff"><span>Pink Fluffy</span></label>
+      <label><input type="radio" name="outfit" id="o3" value="boots"><span>Plateau 20 cm</span></label>
+      <label><input type="radio" name="outfit" id="o4" value="all"><span>ALLES gleichzeitig</span></label>
+    </div>
+    <p class="say" id="outTxt" style="margin-top:14px">Wähl was aus, Babe.</p>
+  </div>
+
+  <div class="card">
+    <h2 class="glit">Meine Aura-Farbe</h2>
+    <div class="colors" id="colors"></div>
+    <p class="say" id="auraTxt" style="margin-top:14px">Die ganze Seite übernimmt deine Aura.</p>
+  </div>
+
+  <div class="card">
+    <h2 class="glit">Koffer-Check ♡</h2>
+    <div class="check" id="pack"></div>
+    <div class="bar"><i id="packBar"></i></div>
+    <p class="say" id="packTxt"></p>
+  </div>
+
+  <div class="card">
+    <h2 class="glit">So ein Semi-Genius bin ich</h2>
+    <input type="range" id="genius" min="0" max="100" value="50">
+    <div class="big" id="genVal">50%</div>
+    <p class="say" id="genTxt"></p>
+  </div>
+
+  <div class="card">
+    <h2 class="glit">So viel Geld werde ich im Casino ausgeben</h2>
+    <div class="eur"><input type="number" id="casino" min="0" step="1" placeholder="( )"><span>€</span></div>
+    <p class="say" id="casTxt" style="margin-top:12px">Bitte Zahl eintragen. Bunbun schaut zu.</p>
+  </div>
+
+  <div class="card">
+    <h2 class="glit">Wie viele Trdelník esse ich?</h2>
+    <input type="number" id="trdl" min="0" step="1" placeholder="0">
+    <div class="big" id="trdlOut">🥐 × 0</div>
+    <p class="say" id="trdlTxt">Das sind Baumstriezel. Sehr wichtig.</p>
+  </div>
+</section>
+
+<p class="small" style="text-align:center;margin-top:34px;font-weight:900">♡ Alle Fakten auf dieser Seite sind 100 % Unsinn ♡ ギャルは永遠 ♡</p>
+</div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const T=new Date('2026-12-27T08:00:00+01:00').getTime();
+const pad=n=>String(n).padStart(2,'0');
+const tick=()=>{const ms=T-Date.now();
+  if(ms<=0){$('cd').innerHTML='<div style="grid-column:1/-1"><b>ES GEHT LOS!!!</b><span>✧ Prag, wir sind da ✧</span></div>';return}
+  const s=Math.floor(ms/1000);$('d').textContent=Math.floor(s/86400);$('h').textContent=pad(Math.floor(s%86400/3600));$('m').textContent=pad(Math.floor(s%3600/60));$('s').textContent=pad(s%60)};
+tick();setInterval(tick,1000);
+
+const facts=['Fun Fact: In Prag gibt es 100 Türme und 0 Gyarus. NOCH.','Wissenschaftlich bewiesen: Countdowns laufen schneller, wenn man glitzert.','Der Bus fährt mit 87 % Vibes und 13 % Diesel.','In Prag heißt „Hallo“ übersetzt „KYAAA~“ (Quelle: Bunbun).','Bitte 3 Sonnenbrillen einpacken. Eine für dich, zwei für Bunbun.','Gyaru-Regel Nr. 1: Mehr Glitzer. Gyaru-Regel Nr. 2: siehe Regel 1.','Plateauschuhe unter 10 cm gelten in Prag als Hausschuhe.','Die Moldau ist eigentlich nur ein sehr langer Glitzerfluss.'];
+let fi=0;const nf=()=>{$('nonsense').textContent=facts[fi++%facts.length]};nf();setInterval(nf,4500);
+
+const sp=$('sparkles'),sym=['✦','✧','★','♡','✿','⋆'],cols=['#ffc83d','#ff3fa4','#b16cff','#fff'];
+const glitTxt=n=>n==0?'Kein Glitzer?? Bist du krank??':n<30?'Dezent. Fast schon Büro.':n<70?'Solides Gyaru-Niveau ✧':n<120?'Augen tränen vor Schönheit.':'MAXIMALER GLITZER. Die NASA kann dich sehen.';
+const setGlit=n=>{sp.innerHTML='';for(let i=0;i<n;i++){const e=document.createElement('span');e.className='sp';e.textContent=sym[i%sym.length];e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.fontSize=(10+Math.random()*24)+'px';e.style.animationDelay=(Math.random()*2.4)+'s';e.style.color=cols[i%4];sp.appendChild(e)}$('glitN').textContent=n+' Glitzer';$('glitTxt').textContent=glitTxt(n)};
+$('glitter').addEventListener('input',e=>setGlit(+e.target.value));setGlit(+$('glitter').value);
+
+let joy=0;try{joy=+localStorage.getItem('pragJoy')||0}catch(e){}
+const joyLvl=n=>n<5?'× gefreut. Aufwärmen …':n<20?'× gefreut. Leichtes Kribbeln im Bauch!':n<50?'× gefreut. Freude-Level: GYARU!!':n<100?'× gefreut. Bunbun ist beeindruckt.':n<500?'× gefreut. Freude überschreitet Prager Stadtgrenzen.':'× gefreut. Du BIST jetzt Prag.';
+const showJoy=()=>{$('joyN').textContent=joy;$('joyMsg').textContent=joyLvl(joy)};showJoy();
+$('joyBtn').addEventListener('click',ev=>{joy++;try{localStorage.setItem('pragJoy',joy)}catch(e){}showJoy();
+  const p=document.createElement('span');p.className='pop-float';p.textContent=['+1 ♡','KYAA!','yay~','✧+1✧','チョベリグ'][joy%5];
+  const r=ev.currentTarget.getBoundingClientRect();p.style.left=(r.left+Math.random()*r.width)+'px';p.style.top=r.top+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),1000)});
+
+const pre=['✧','☆','♡','★彡'],suf=['-chan','-tan','-hime','-sama'],tit=['Prag-Queen','Moldau-Prinzessin','Glitzer-Lord','Casino-Göttin','Plateau-Legende'];
+const hash=s=>[...s].reduce((a,c)=>a*31+c.charCodeAt(0)>>>0,7);
+const gname=()=>{const v=$('gname').value.trim();if(!v){$('gout').textContent='✧Prinzessin-chan✧';return}const h=hash(v);$('gout').textContent=pre[h%4]+v+suf[(h>>3)%4]+' ☆ '+tit[(h>>6)%5]+pre[h%4]};
+$('gname').addEventListener('input',gname);gname();
+
+const outs={leo:'Leopard!! Sehr gyaru. Prag wird brüllen.',fluff:'Pink Fluffy: du bist jetzt offiziell eine Wolke.',boots:'20 cm Plateau: du siehst Prag von oben, wie ein Turm.',all:'ALLES gleichzeitig. Die einzig richtige Antwort ♡'};
+$('outfit').addEventListener('change',e=>{$('outTxt').textContent=outs[e.target.value]});
+
+const auras=[['#ff3fa4','Klassik-Pink. Zeitlos. Ikonisch.'],['#b16cff','Lila: mysteriös, wie ein Casino um 3 Uhr.'],['#ff8a00','Orange: Solarium-Gyaru-Energie.'],['#00c2d1','Türkis: Moldau-Vibes.'],['#e0a400','Gold: du bist der Schatz.'],['#ff5e7e','Erdbeermilch. Natürlich.']];
+const setAura=i=>{document.documentElement.style.setProperty('--aura',auras[i][0]);$('auraTxt').textContent=auras[i][1];document.querySelectorAll('#colors button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
+$('colors').innerHTML=auras.map((a,i)=>`<button type="button" aria-label="Aura ${i+1}" aria-pressed="false" style="background:${a[0]}" data-i="${i}"></button>`).join('');
+$('colors').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setAura(+b.dataset.i)});
+
+const items=['Sonnenbrille','Zweite Sonnenbrille','Glitzer (1 kg)','Plateauschuhe','Fake-Wimpern','Snacks für den Bus','Ausweis (langweilig aber wichtig)','Gute Laune'];
+$('pack').innerHTML=items.map((t,i)=>`<label><input type="checkbox" id="p${i}"> ${t}</label>`).join('');
+const packUpd=()=>{const n=document.querySelectorAll('#pack input:checked').length,p=Math.round(n/items.length*100);$('packBar').style.width=p+'%';$('packTxt').textContent=p===100?'100 %!! Koffer ist bereit für Prag ♡':p+' % gepackt. '+(n<3?'Panik? Nein, Glitzer.':'Läuft, Babe!')};
+$('pack').addEventListener('change',packUpd);packUpd();
+
+const gt=v=>v<10?'Kartoffel mit Glitzer':v<30?'denkt manchmal, meistens nicht':v<50?'halber Genius, halber Snack':v<70?'offiziell semi!!':v<90?'fast Einstein, nur süßer':v<100?'Gehirn glitzert sichtbar':'100 %?? das ist dann ja voll-Genius, illegal';
+const genUpd=()=>{const v=$('genius').value;$('genVal').textContent=v+'%';$('genTxt').textContent=gt(+v)};
+$('genius').addEventListener('input',genUpd);genUpd();
+
+const ct=v=>v===''?'Bitte Zahl eintragen. Bunbun schaut zu.':v==0?'0 €? Sehr weise. Bunbun nickt.':v<50?'Kleines Glücksspielchen. Süß.':v<200?'Mutig, Prinzessin!':v<1000?'Herr Karpfen fällt vor Schreck vom Haken.':'Herr Karpfen hält dich für eine Milliardärin.';
+$('casino').addEventListener('input',e=>{$('casTxt').textContent=ct(e.target.value)});
+
+const tt=n=>n==0?'Null?? Dann gehst du nicht wirklich nach Prag.':n<3?'Vernünftig. Langweilig, aber vernünftig.':n<6?'Perfekte Gyaru-Menge ♡':n<15?'Du wirst selbst zu einem Trdelník.':'Bäckereien in Prag schließen vorsorglich.';
+$('trdl').addEventListener('input',e=>{const n=Math.max(0,Math.min(999,+e.target.value||0));$('trdlOut').textContent='🥐 × '+n;$('trdlTxt').textContent=tt(n)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
